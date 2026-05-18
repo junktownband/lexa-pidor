@@ -7,7 +7,7 @@
 1. Распакуй архив.
 2. Открой Obsidian.
 3. Нажми `Open folder as vault`.
-4. Выбери папку `lesha_vibecoder_obsidian_vault`.
+4. Выбери папку `lexa-pidor`.
 5. Начни с файла `00 - Главная карта.md`.
 
 ## Структура
